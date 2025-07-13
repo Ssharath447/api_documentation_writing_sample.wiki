@@ -31,6 +31,7 @@ End-point for this operation:
 
 ``{{baseUrl}}/v1/balance``
 
+#### Responses
 Responses will return standard code
 
 Response `200 ok`
@@ -71,3 +72,7 @@ Response `200 ok`
         ]
     }
 }`
+
+####  Parameters
+
+`parameter1` - this when you should use it; type: optional/mandatory; do we have prefixed values; enter an example
