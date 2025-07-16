@@ -1,12 +1,12 @@
-This is the Technical writing porfolio of Sharath Babu Reddy
+This is the Technical writing portfolio of Sharath Babu Reddy
 
-# Sample stripe API documentation
+# Stripe API documentation
 ## Introduction
--> what is stripe: What is the API all about. Target audience, Use this API for.....finance management of online stores.
+It is a REST API. The developer can use this API for finance management of online stores. 
 
 ## How to connect to the stripe API
-...To connect to stripe API, you need to use the https://api.stripe.com base URL...
-You also need to register for an account on stripe.com to be able to get full access...
+Connect to stripe API by using this https://api.stripe.com.
+Register to the stripe account www.stripe.com to get full access.
 
 ## How to authenticate to the stripe API
 go...do that...obtain api key.
