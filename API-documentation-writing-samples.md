@@ -9,7 +9,10 @@ Connect to stripe API by using this https://api.stripe.com.
 Register to the stripe account www.stripe.com to get full access.
 
 ## How to authenticate to the stripe API
-go...do that...obtain api key.
+1. Search for 'api key'. 
+2. Open the Developers API keys. 
+3. Find the 'Secret key'.
+
 Stripe api supports the following type of authentication:
 -bearer token...
 give an example how it may look like
