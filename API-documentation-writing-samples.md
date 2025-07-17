@@ -13,8 +13,8 @@ Register to the stripe account www.stripe.com to get full access.
 2. Open the Developers API keys. 
 3. Find the 'Secret key'.
 
-Stripe api supports the following type of authentication: 
-Bearer Token ``sk_test_51RkI9FQqQeoxtzDkh7y6UFBzL8AUYK258raWQPozJ6emSetEl5BXJqVAwasXsDqgqmoBRndkhyiYgBQfH5djnWuE00M7fixXgh``
+Stripe api supports Bearer Token type authentication:
+``sk_test_51RkI9FQqQeoxtzDkh7y6UFBzL8AUYK258raWQPozJ6emSetEl5BXJqVAwasXsDqgqmoBRndkhyiYgBQfH5djnWuE00M7fixXgh``
 
 
 ## Request and Responses of the stripe API
