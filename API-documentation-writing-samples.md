@@ -1,12 +1,10 @@
-This is the Technical writing portfolio of Sharath Babu Reddy
-
 # Stripe API documentation
 ## Introduction
 It is a REST API. The developer can use this API for finance management of online stores. 
 
 ## How to connect to the stripe API
-Connect to stripe API by using this https://api.stripe.com.
-Register to the stripe account www.stripe.com to get full access.
+* Connect to stripe API by using this https://api.stripe.com.
+* Register to the stripe account www.stripe.com to get full access.
 
 ## How to authenticate to the stripe API
 1. Search for 'api key'. 
