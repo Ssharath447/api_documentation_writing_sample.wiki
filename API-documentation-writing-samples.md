@@ -66,4 +66,4 @@ Response `200 ok`
 }`
 
 ####  Parameters
-`parameter1` - Use it for testing purpose and it is a optional parameter. Type 'test' in value.
+`parameter1` - Use it for testing purpose and it is a optional parameter. Type `test` in value.
