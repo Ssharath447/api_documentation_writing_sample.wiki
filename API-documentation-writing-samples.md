@@ -66,5 +66,4 @@ Response `200 ok`
 }`
 
 ####  Parameters
-
-`parameter1` - this when you should use it; type: optional/mandatory; do we have prefixed values; enter an example
+`parameter1` - Use it for testing purpose and it is a optional parameter. Type 'test' in value.
