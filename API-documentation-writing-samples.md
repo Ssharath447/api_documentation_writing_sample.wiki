@@ -15,8 +15,6 @@ Stripe api supports Bearer Token type authentication:
 ``sk_test_51RkI9FQqQeoxtzDkh7y6UFBzL8AUYK258raWQPozJ6emSetEl5BXJqVAwasXsDqgqmoBRndkhyiYgBQfH5djnWuE00M7fixXgh``
 
 ## Request and Responses of the stripe API
-What can you expect as response...
-
 ## Functionality
 As a developer using the stripe API you can check the balance on credit card.
 
