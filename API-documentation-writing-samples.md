@@ -16,26 +16,20 @@ Register to the stripe account www.stripe.com to get full access.
 Stripe api supports Bearer Token type authentication:
 ``sk_test_51RkI9FQqQeoxtzDkh7y6UFBzL8AUYK258raWQPozJ6emSetEl5BXJqVAwasXsDqgqmoBRndkhyiYgBQfH5djnWuE00M7fixXgh``
 
-
 ## Request and Responses of the stripe API
 What can you expect as response...
 
 ## Functionality
-What can one do using the API?
+As a developer using the stripe API you can check the balance on credit card.
 
-As a developer using the stripe API you can:
-Check the balance on credit card
-
-## Balance
+### Balance
 You can use the balance request to find out what is the amount credit card.
-`GET` operation is possible only for this request! 
+`GET` operation is possible for this request! 
 End-point for this operation:
 
 ``{{baseUrl}}/v1/balance``
 
 #### Responses
-Responses will return standard code
-
 Response `200 ok`
 
 `{
