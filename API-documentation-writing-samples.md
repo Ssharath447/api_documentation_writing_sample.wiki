@@ -26,7 +26,7 @@ End-point for this operation:
 ``{{baseUrl}}/v1/balance``
 
 #### Responses
-Response `200 ok`
+Response `200 Good`
 
 `{
     "object": "balance",
@@ -62,6 +62,15 @@ Response `200 ok`
                 "currency": "usd"
             }
         ]
+    }
+}`
+
+Response '400 Bad'.
+
+`{
+    "error": {
+        "message": "Invalid API Key provided: {{secret**ey}}",
+        "type": "invalid_request_error"
     }
 }`
 
